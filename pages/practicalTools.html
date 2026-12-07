@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practical Tools</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <style>
+  </style>
 </head>
 <body>
     <header class="topOfPage" style="background-color: #5698e2; color: #fff; text-align: center;">
-        <div class="topOfPage">
             <div><h1>Practical AI Tools</h1></div>
             <div class="progress-bar">
                 <div id="bar1"></div>
                 <script src="../scripts/bar.js"></script>
             </div>
             <div><a href="../index.html"><img src="../media/images/canva-ai-chip-icon-MAHGckm6hSQ.webp" alt="Image of website logo" ></a></div>
-        </div>
     </header>
 
     <nav>
@@ -37,5 +37,11 @@
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi atque aliquam cumque quibusdam molestias, obcaecati ipsam animi beatae voluptas quam rerum unde optio soluta in incidunt labore. Obcaecati, exercitationem distinctio.
                 </h3>
     </main>
+    <div class="quiz-container" id="quiz">
+        <h3 id="question-text">Question goes here</h3>
+        <div id="options-container"></div>
+        <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+    <script src="../scripts/quiz.js"></script>
 </body>
 </html>

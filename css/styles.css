@@ -21,10 +21,10 @@
   max-height: 50px;
   height: auto;
   width: auto;
-  outline: 2px solid rgb(0, 26, 255);
+  outline: 2px solid #4da3ff;
   border-radius: 10px;
-  border-bottom: 5px solid #0056ff;
-  border-right: 5px solid #0056ff;  
+  border-bottom: 5px solid #4da3ff;
+  border-right: 5px solid #4da3ff;  
 }
 
 .topOfPage img:hover {
@@ -34,24 +34,22 @@
 
 .topOfPage img:active {
   transform: scale(0.95) rotate(0deg);
-  border-bottom: 2px solid #0056ff;
-  border-right: 2px solid #0056ff;
+  border-bottom: 2px solid #4da3ff;
+  border-right: 2px solid #4da3ff;
   transition: transform 0.1s ease;
 }
 
 h1 {
   position: relative;
   overflow: hidden;
-  background: 
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 50%),
-    radial-gradient(circle, #0076fd, #5698e2);
+  background: #4da3ff;
   color: white;
   border-radius: 10px;
   padding: 10px;
   padding-left: 20px; 
   padding-right: 20px; 
-  border-bottom: 5px solid #0056ff;
-  border-right: 5px solid #0056ff;
+  border-bottom: 5px solid #4da3ff;
+  border-right: 5px solid #4da3ff;
 }
 
 h1::after {
@@ -85,7 +83,7 @@ h1::after {
 #bar1 {
   width: 0%;
   height: 30px;
-  background: linear-gradient(45deg, #0056ff, yellow, #0056ff);  transition: width 0.1s linear;
+  background: green;
   animation: bar-anim 3s linear infinite;
   filter: drop-shadow(0 0 8px oklch(62.59% 0.0605 172.99));
 }
@@ -107,6 +105,10 @@ body {
   background-color: #fcfcfc;
 }
 
+nav {
+  position: sticky;
+}
+
 nav ul {
   list-style-type: none;
   margin: 0;
@@ -114,7 +116,7 @@ nav ul {
   display: flex;
   justify-content: left;
   gap: 20px;
-  background: linear-gradient(90deg, #0056ff, #00c6ff, #0056ff);
+  background: #4da3ff;
   background-size: 200% 100%;
   /* border-radius: 12px; */
   box-shadow: 0 4px 15px rgba(0, 86, 255, 0.2);
@@ -133,11 +135,7 @@ nav a {
   font-weight: bold;
   display: inline-block;
   padding: 15px 25px;
-  background: linear-gradient(
-    to bottom,
-    #4da3ff,
-    #2c87f0
-  );
+  background: #4da3ff;
   border-top: 2px solid #7ec0ff;
   border-left: 2px solid #7ec0ff;
   border-right: 3px solid #0045cc;
@@ -148,22 +146,14 @@ nav a {
 }
 
 nav a:hover {
-  background: linear-gradient(
-    to bottom,
-    #66b2ff,
-    #3a95ff
-  );
+  background: #4da3ff;
   transform: translateY(-4px) scale(1.05) rotate(2deg);
   border-bottom: 7px solid #0045cc;
   box-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff, 0 0 20px #00f3ff;
 }
 
 nav a:active {
-  background: linear-gradient(
-    to bottom,
-    #1f78e5,
-    #0056ff
-  );
+  background: #4da3ff;
   transform: translateY(3px) scale(0.95);
   border-bottom: 2px solid #0045cc;
   box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.25);
@@ -171,21 +161,22 @@ nav a:active {
 
 img {
   border-radius: 40px;
-  border-bottom: 5px solid #0056ff;
+  border-bottom: 5px solid #4da3ff;
 }
 
 h2 {
   padding: 1%;
   margin: auto;
-background-image: linear-gradient( 109.5deg,  rgba(76,221,242,1) 11.2%, rgba(92,121,255,1) 91.1% );  border-radius: 20px;
+background: #4da3ff;
   color:white;
 }
+
 h3 {
   padding:0.9%;
   margin: 0.1%;
   border-radius: 5px;
-background-image: linear-gradient( 109.5deg, rgba(92,121,255,1) 11.2%, rgba(76,221,242,1) 91.1% );   /* Fallback color for very old browsers */
-  color: #3b82f6; 
+background: #4da3ff;   /* Fallback color for very old browsers */
+  color: #4da3ff; 
   
   /* 1. Define the gradient */
   
@@ -195,4 +186,44 @@ background-image: linear-gradient( 109.5deg, rgba(92,121,255,1) 11.2%, rgba(76,2
   
   /* 3. Make the text fill transparent to reveal the background */
   color: transparent;
+}
+
+.quiz-container {
+  max-width: 80%;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  border: 2px solid #000;
+  border-radius: 2rem;
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #555;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quiz-option:hover {
+  background: #96ccff;
+}
+
+.quiz-option.selected {
+  background: #1ca102;
+  color: #fff;
+  border-color: #1ca102;
+}
+
+#next-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #ff503d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
